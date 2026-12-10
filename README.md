@@ -7,6 +7,25 @@ marketing sites and browser tools, shipped on Vercel.
 
 ## Projects
 
+### [Pixel Diff](https://github.com/SaifMostafa0/pixel-diff) · [live demo](https://pixel-diff.vercel.app)
+Visual regression in the browser: compare a design mockup with a screenshot of the built UI.
+Perceptual (YIQ) pixel diff with anti-aliasing detection, running in a Web Worker with
+transferable buffers; side-by-side, onion-skin, swipe and overlay views; ignore regions and
+clustered difference boxes. Nothing leaves the browser.
+*Next.js 16, TypeScript, Canvas, Web Workers, Vitest, Playwright.* · [design notes](https://github.com/SaifMostafa0/pixel-diff/blob/main/docs/DESIGN.md)
+
+### [Path Studio](https://github.com/SaifMostafa0/svg-path-studio) · [live demo](https://svg-path-studio.vercel.app)
+A visual SVG path editor: drag anchors and Bézier handles, with the `d` attribute in two-way
+sync. Hand-written parser for the full path grammar, arc-to-cubic conversion, gesture-aware
+undo/redo, zoom/pan and keyboard editing.
+*Next.js 16, TypeScript, SVG, pointer events, Vitest, Playwright.* · [design notes](https://github.com/SaifMostafa0/svg-path-studio/blob/main/docs/DESIGN.md)
+
+### [Contrast Lab](https://github.com/SaifMostafa0/contrast-lab) · [live demo](https://contrast-lab-steel.vercel.app)
+Accessible color palettes: OKLCH tonal scales with CSS Color 4 gamut mapping, a keyboard-navigable
+WCAG 2 / APCA contrast grid, color-vision simulation and "fix it" suggestions. The whole state
+lives in the URL and shared links render on the server.
+*Next.js 16 (Server Components), TypeScript, Tailwind CSS 4, Vitest, Playwright.* · [design notes](https://github.com/SaifMostafa0/contrast-lab/blob/main/docs/DESIGN.md)
+
 ### [Workboard](https://github.com/SaifMostafa0/workboard) · [live demo](https://workboard-blush.vercel.app)
 A local-first project and task manager that runs entirely in the browser: Kanban, list, calendar,
 timeline and reports over IndexedDB, with no backend. Installable PWA with encrypted backups.
